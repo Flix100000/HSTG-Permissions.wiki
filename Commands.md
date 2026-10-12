@@ -1,4 +1,3 @@
-# Commands
 
 `/hstgperms` needs operator level 2. It belongs to this addon, so a stage can hand it to non-operators
 but never take it away.

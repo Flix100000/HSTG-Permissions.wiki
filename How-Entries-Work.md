@@ -1,4 +1,3 @@
-# How Entries Work
 
 ## The one rule
 

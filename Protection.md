@@ -1,4 +1,3 @@
-# Protection
 
 A stage that hands out `/op` would be a backdoor. A stage that takes `/history` away in single player
 would lock you out of your own world, because there is no console to fix it. So some commands have

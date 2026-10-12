@@ -1,4 +1,3 @@
-# Ranks
 
 An individual stage can carry a rank: a prefix and/or suffix around the player's name, like
 `[Admin] Steve`. It shows up in chat, in the tab list and on the name tag above the player's head.

@@ -1,4 +1,3 @@
-# The Commands Tab
 
 Every stage in the History Stages editor gets a **Commands** tab, for global and individual stages alike.
 You need operator rights (level 2) to use it, the same as the editor itself.

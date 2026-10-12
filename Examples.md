@@ -1,4 +1,3 @@
-# Examples
 
 ## Creative only late in the game
 

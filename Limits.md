@@ -1,4 +1,3 @@
-# Limits
 
 Some things the addon can't do. Most of them come from how Minecraft handles commands.
 

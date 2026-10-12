@@ -1,4 +1,3 @@
-# Configuration
 
 The server config is `config/hstg_permissions-server.toml`. You can also change everything in game: open
 the History Stages config editor and go to the section **HSTG: Permissions**. Changes apply right away.

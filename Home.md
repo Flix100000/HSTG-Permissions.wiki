@@ -1,0 +1,1 @@
+# HSTG: Permissions
